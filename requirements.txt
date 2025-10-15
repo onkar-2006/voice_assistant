@@ -1,0 +1,10 @@
+flask
+flask-cors
+groq
+gTTS
+python-dotenv
+pymongo
+langchain-core
+langchain-groq
+langgraph
+gunicorn
